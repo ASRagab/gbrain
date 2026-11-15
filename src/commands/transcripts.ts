@@ -68,6 +68,7 @@ const FORMATS: readonly TranscriptFormat[] = [
   'grok',
   'gemini-cli',
   'chatgpt',
+  'amp-export',
   'claude-export',
 ];
 
@@ -225,7 +226,7 @@ skip). Embedding is OFF by default; run the embed backfill later or opt in.
                     (recorded by Claude Code for the provider's scratch cwds;
                     excluded by default to avoid a self-ingestion loop)
   --format F        claude-code | codex | openclaw | hermes | grok |
-                    gemini-cli | chatgpt | claude-export (auto-detected when omitted)
+                    gemini-cli | chatgpt | claude-export | amp-export (auto-detected when omitted)
   --provider SLUG   Label the origin of a converted transcript, without
                     changing its format (e.g. muse-example; up to 40
                     lowercase letters or digits with single hyphens)

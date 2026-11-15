@@ -33,6 +33,7 @@ export type TranscriptFormat =
   | 'grok'
   | 'gemini-cli'
   | 'chatgpt'
+  | 'amp-export'
   | 'claude-export';
 
 export interface TranscriptMessage {
@@ -144,6 +145,7 @@ const SLUG_DIRS: Record<TranscriptFormat, string> = {
   grok: 'conversations/sessions',
   'gemini-cli': 'conversations/sessions',
   chatgpt: 'conversations/chatgpt',
+  'amp-export': 'conversations/sessions',
   'claude-export': 'conversations/claude',
 };
 
@@ -154,6 +156,7 @@ const HARNESS_FORMATS: ReadonlySet<TranscriptFormat> = new Set([
   'hermes',
   'grok',
   'gemini-cli',
+  'amp-export',
 ]);
 
 export const TRANSCRIPT_PROVIDER_RE = /^[a-z0-9](?:[a-z0-9]|-(?=[a-z0-9])){0,39}$/;

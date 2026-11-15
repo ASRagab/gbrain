@@ -26,6 +26,7 @@ import { grokAdapter } from './grok.ts';
 import { geminiCliAdapter, geminiTmpRoot } from './gemini-cli.ts';
 import { chatgptExportAdapter } from './chatgpt-export.ts';
 import { claudeExportAdapter } from './claude-export.ts';
+import { ampAdapter } from './amp.ts';
 
 // ── Harness discovery roots (discovery mode only) ───────────────────────────
 
@@ -92,6 +93,7 @@ export function transcriptAdapters(): TranscriptAdapter[] {
     codexAdapter,
     claudeCodeAdapter,
     grokAdapter,
+    ampAdapter,
     geminiCliAdapter,
     claudeExportAdapter,
     chatgptExportAdapter,
